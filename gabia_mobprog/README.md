@@ -1,0 +1,9 @@
+# Lab Activity 0B: Discussion
+
+Creating and running my first Flutter application allowed me to understand the basic process of developing a mobile application using the Flutter framework. I started by creating a new Flutter project in Visual Studio Code using the Empty Application template. I then explored the project structure, particularly the `lib` folder and the `main.dart` file, which contains the main source code responsible for displaying the application's interface.
+
+During the activity, I used the `flutter doctor` command to verify my Flutter development environment and check whether the necessary tools were properly configured. One of the steps I needed to complete was selecting Windows Desktop as my target device. I also verified the availability of the device using the `flutter devices` command to ensure that Flutter could recognize the selected platform.
+
+After configuring the environment, I executed `flutter pub get` to retrieve the project's dependencies and used `flutter run -d windows` to launch the application. The application successfully opened in a separate Windows window and displayed the text "Hello World!" at the center of the screen. This confirmed that the project was properly configured and that the application could be compiled and executed successfully.
+
+Through this activity, I learned how Flutter projects are structured, how Dart code is used to create application interfaces, and how to execute applications using a selected target device. I also gained experience using Flutter diagnostic commands to verify the development environment. For future mobile development activities, I will make sure to check the SDK configuration, install the required dependencies, verify the availability of testing devices, and save my project files regularly to avoid unnecessary development issues.
